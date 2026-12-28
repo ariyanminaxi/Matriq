@@ -20,6 +20,7 @@ def check_conflicts(record_a:dict, record_b:dict) -> dict:
     for field in Record.__annotations__.keys():
         if record_a.get(field) is None or record_b.get(field) is None:
             missing_fields.append(field)
+            reasons.append(f"Missing field: {field}")
         elif record_a[field] != record_b[field]:
             conflicting_fields.append(field)
             reasons.append({"record_a":record_a[field], "record_b": record_b[field]})
