@@ -1,7 +1,0 @@
-
-
-
-# Cache Folders
-__pycache__
-.pytest_cache
-*.db
