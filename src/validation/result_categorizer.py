@@ -2,7 +2,7 @@ import logging
 
 
 logger = logging.getLogger(__name__)
-def categorize_match(conflict_result:dict):
+def categorize_match(conflict_result: dict) -> str:
     conflict = True if len(conflict_result["conflicting_fields"]) > 0 else False
     crit_field = ['diameter_mm', 'length_mm', 'material', 'grade']
     crit_miss = False
