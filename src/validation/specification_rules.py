@@ -23,7 +23,7 @@ def check_conflicts(record_a:dict, record_b:dict) -> dict:
             reasons.append(f"Missing field: {field}")
         elif record_a[field] != record_b[field]:
             conflicting_fields.append(field)
-            reasons.append({"record_a":record_a[field], "record_b": record_b[field]})
+            reasons.append(f"Conflict in field: {field}")
         else:
             reasons.append(f"Matches")
     logger.debug("conflicts=%s missing=%s reasons=%d", conflicting_fields, missing_fields, len(reasons))
