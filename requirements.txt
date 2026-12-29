@@ -1,0 +1,11 @@
+pandas
+numpy
+openpyxl
+rapidfuzz
+scikit-learn
+sqlalchemy
+streamlit
+plotly
+pytest
+ruff
+python-dotenv
