@@ -16,7 +16,7 @@ def record():
         }
     return _record
 
-class Test_exact_matcher:
+class Test_find_exact_matches:
     def test_identical_records(self, record):
         local_a = record(101)
         local_b = record(102)

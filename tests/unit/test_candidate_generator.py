@@ -3,7 +3,7 @@ from src.matching.candidate_generator import generate_candidates
 
 @pytest.fixture
 def record():
-    def _record(record_id):
+    def _record(record_id: int) -> dict:
         return {
             'record_id': record_id,
             'component_type': "hex_bolt",
@@ -11,7 +11,7 @@ def record():
             'length_mm': 30.0
         }
     return _record
-class Test_candidate_generator:
+class Test_generate_candidates:
     def test_matching_records(self, record):
         local_a = record(101)
         local_b = record(102)

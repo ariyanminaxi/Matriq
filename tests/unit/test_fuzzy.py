@@ -2,7 +2,7 @@ import pytest
 from src.matching.fuzzy_matcher import calculate_fuzzy_score
 
 
-class Test_fuzzy_matcher:
+class Test_calculate_fuzzy_score:
     def test_identical_strings(self):
         a = "hex bolt m8 x 30 ss304"
         b = "hex bolt m8 x 30 ss304"

@@ -16,7 +16,7 @@ def record_a():
 }
     return record
 
-class Test_specification_rules:
+class Test_check_conflicts:
     def test_all_fields_filled(self,record_a):
         local_b = record_a
         result = check_conflicts(record_a, local_b)
@@ -55,7 +55,7 @@ class Test_specification_rules:
         assert len(result["conflicting_fields"]) == 0
         assert len(result["reasons"]) == 8
 
-class Test_result_categorizer:
+class Test_categorize_match:
     def test_different_length_mm(self, record_a):
         local_b = {**record_a, "length_mm": 40.0}
         result = check_conflicts(record_a, local_b)
