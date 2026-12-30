@@ -77,7 +77,7 @@ class Test_result_categorizer:
     def test_coating_missing(self, record_a):
         local_b = {**record_a, "coating": None}
         result = check_conflicts(record_a, local_b)
-        fre = categorize_match(result)
+        fre = categorize_match(result, 0.0, 90.0)
         assert fre == 'potential_match'
 
     def test_all_fields_match(self, record_a):
