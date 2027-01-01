@@ -1,0 +1,11 @@
+record_id,description_normalized,component_type,diameter_mm,length_mm,thread_pitch_mm,material,grade,coating,standard
+101,hex bolt m8 x 30 ss304,hex_bolt,8,30,1.25,stainless_steel,SS304,none,ISO 4017
+102,hex bolt m8 x 30 ss304,hex_bolt,8,30,1.25,stainless_steel,SS304,none,ISO 4017
+103,stainless hex head bolt m10 x 40 a2-70,hex_bolt,10,40,1.5,stainless_steel,A2-70,none,ISO 4017
+104,bolt hex m10 x 40 a2-70,,10,40,1.5,stainless_steel,A2-70,none,ISO 4017
+105,hex bolt m8 x 40 ss304,hex_bolt,8,40,1.25,stainless_steel,SS304,none,ISO 4017
+106,hex bolt m8 x 30 ss316,hex_bolt,8,30,1.25,stainless_steel,SS316,none,ISO 4017
+107,hex bolt m10 x 50 grade 8.8,hex_bolt,10,50,1.5,carbon_steel,8.8,zinc_plated,ISO 4017
+108,hex bolt m10 x 50 grade 10.9,hex_bolt,10,50,1.5,carbon_steel,10.9,zinc_plated,ISO 4017
+109,hex bolt m12 x 60 grade 8.8,hex_bolt,12,60,1.75,carbon_steel,8.8,zinc_plated,ISO 4017
+110,hex bolt m12 x 60 grade 8.8,hex_bolt,12,60,1.75,carbon_steel,8.8,zinc_plated,ISO 4017

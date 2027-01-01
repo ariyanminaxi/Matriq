@@ -1,0 +1,9 @@
+record_id_a,record_id_b,label
+101,102,duplicate
+109,110,duplicate
+103,104,potential_match
+103,106,conflict
+101,105,conflict
+101,103,uncertain
+107,109,uncertain
+107,108,conflict
